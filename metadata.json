@@ -1,0 +1,8 @@
+{
+  "name": "Girls Party Flyer Maker",
+  "description": "Customize headlines, event details, illustrations & color themes in an offline-ready 100% vector party flyer maker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
